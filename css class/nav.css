@@ -1,0 +1,28 @@
+body{ background-color: yellow;background-repeat: no-repeat;background-size: 100%;
+    background-image: url(img/black.jpg) 
+}
+header{
+    background-color: rgba(44, 4, 113, 0.13);
+    padding: 15px;
+width: 150px;
+background-attachment: fixed;
+}
+
+h1{
+    margin-left: 8px;
+    color: white;
+}
+nav, ul,li,a{text-decoration: none;
+    list-style: none;
+    margin-top: 4rem;
+    color: white;
+}
+a{
+    border: 1px solid red;
+    padding: 10px;
+    background-color: rgb(9, 2, 11);
+}a:hover{
+    background-color: red;
+    color: white;
+    transition: 1s ease-in;
+}

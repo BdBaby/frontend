@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form action="class.html">
+    <!-- fieldset -->
+     <fieldset>
+        <legend>bio data</legend>
+    <!-- this is the email type attribute -->
+    <label for="fname">first NAME</label>
+    <input type="text" id="fname" name="fname" required placeholder="first name" size="35"> <br><br>
+    <label for="lname">last NAME</label>
+    <input type="text" id="lname" name="lname" required placeholder=" last name" value="last name" readonly><br><br>
+    <label for="mail" >Email</label>
+    <input type="email" id="mail" required required placeholder="your mail"> <br><br>
+    <!-- this is the checkbox attribute -->
+<label for="question">what course do you offer</label> <br><br>
+<input type="checkbox">HTML <br> 
+<input type="checkbox">css <br> 
+<input type="checkbox">javascript <br><br>
+<!-- this is the radio attribute -->
+<label for="question">what course do you offer</label> <br><br>
+<input type="radio">HTML <br> 
+<input type="radio">css <br> 
+<input type="radio">javascript <br> <br>
+<!-- this is the password attribute -->
+<label for="pw">passworld</label>
+<input type="password" id="pw" name="password" required placeholder="enter password" autofocus> <br><br>
+<!-- select atrribute -->
+ <label for="browser">Names of browsers</label>
+ <select name="browser" id="browser">
+    <option value="chrome">chrome</option>
+    <option value="firefox">firefox</option>
+ </select> <br>
+ <!-- text area -->
+  <textarea name="message" rows="10" cols="30" placeholder="message"></textarea> <br><br>
+ <input list="cars">
+ <datalist id="cars">
+    <option value="toyota"></option>
+    <option value="benz"></option>
+ </datalist>
+ <label for="color">choose your color</label>
+ <input type="color" name="color" id="color">
+ <label for="data">date</label>
+ <input type="date" name="date" id="date">
+  <input type="submit" value="submit"> <br> <br>
+   <input type="reset" value="reset"> <br> <br>
+</fieldset>
+</form>
+</body>
+</html>

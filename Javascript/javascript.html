@@ -1,0 +1,75 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background-color: rgba(223, 183, 23, 0.267);}
+        input, button{ padding: 10px;
+        margin:20px;
+    }
+    #result{
+        margin-top: 20px;
+        margin: 5px 0;
+    }
+      
+    </style>
+</head>
+<body>
+    <script src="main.js"></script>
+   <h1>WELCOME TO CERESENCE</h1>
+   <br>
+   <h3>Student grading </h3> -->
+    <!-- <form action="">
+        <label for="firstname">firstname</label>
+        <input type="text" id="firstname">
+        <br>
+        <label for="lastname">lastname</label>
+        <input type="text" id="lastname">
+        <br>
+        <button onclick="SubmitName()">submit</button>
+        <h3 id="result"></h3>
+    </form> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        font-family: 'Courier New', Courier, monospace;
+        padding: 20px;
+    }
+    input, button{
+        padding: 10px;
+        margin: 5px 0;
+    }
+    #result{
+        margin-top: 20px;
+        font-weight: bold;
+    }
+</style>
+<body>
+    <h2>Student Grading System</h2>
+
+    <label for="score">Enter your score (0-100):</label><br>
+    <input type="number" id="score"><br>
+
+    <label for="extraCredit">Extra Credit?</label>
+    <select id="extraCredit">
+        <option value="true">Yes</option>
+        <option value="false">No</option>
+    </select><br>
+
+    <button onclick="calculateGrade()">Submit</button>
+
+    <div id="result"></div>
+    <script src="main.js"></script>
+</body>
+</html>

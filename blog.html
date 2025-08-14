@@ -1,0 +1,100 @@
+      <!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ceresense Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>body {
+      background-image: linear-gradient( to right,#000cb9,#eda408 )
+    } 
+    </style>
+  </head>
+  <body class="min-h-screen font-sans text-gray-800">
+    <!-- Navbar -->
+    <header class="backdrop-blur bg-white/80 border-b border-blue-100 sticky top-0 z-50">
+      <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" class="w-10 h-10" alt="Ceresense Logo" />
+          <h1 class="text-xl font-bold text-blue-700 tracking-wide">CERESENSE BLOG</h1>
+        </div> 
+        <div class="space-x-3">
+            <utton class="px-4 py-2 text-sm font-medium text-blue-700 border border-blue-600 rounded-x1 hover:bg-blue-50 transition">register</utton>
+            <utton class="px-4 py-2 text-sm font-medium text-white bg-blue-600 rounded-x1 hover:bg-blue-700 transition">Sign In</utton>
+        </div>
+     </header>
+     <!-- here section -->
+      <section class="text-center py-14">
+        <h2 class="text-4x1 font-extrabold tezxt-gray-900 mb-3">Explore Ceresense</h2>
+        <p class="text-white text-lg mb-6">Tech deep dives, engineering blog & innovation stories from our Template</p>
+        <div class="flex justify-center flex-wrap gap-3">
+            <button class="px-4 py-1 text-sm rounded-full bg-blue-600 text-white shadow hover:scale-105 transition">ALL</button>
+            <button class="px-4 py-1 text-sm rounded-full bg-blue-100 text-blue-800 hover:bg-blue-200 transition">Cloud</button>
+            <button class="px-4 py-1 text-sm rounded-full bg-blue-100 text-blue-800 hover:bg-blue-200 transition">DevOps</button>
+            <button class="px-4 py-1 text-sm rounded-full bg-blue-100 text-blue-800 hover:bg-blue-200 transition">AI</button>
+            <button class="px-4 py-1 text-sm rounded-full bg-blue-100 text-blue-800 hover:bg-blue-200 transition">engineering</button>
+        
+
+        </div>
+      </section>
+     <!-- Blog Cards -->
+    <section class="max-w-7xl mx-auto px-6 grid gap-8 sm:grid-cols-2 lg:grid-cols-3 pb-20">
+      <!-- Card -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border border-gray-200">
+        <img src="devops.jpeg" class="w-full h-52 object-cover" alt="CI/CD">
+        <div class="p-5 space-y-3">
+          <span class="text-sm text-blue-600 font-semibold">DevOps</span>
+          <h3 class="text-lg font-bold leading-snug">Automating CI/CD Deployments at Ceresense</h3>
+          <p class="text-gray-600 text-sm">
+            Learn how our DevOps team built a robust deployment pipeline using GitHub Actions, Docker, and Kubernetes.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <img src="https://randomuser.me/api/portraits/men/41.jpg" class="w-9 h-9 rounded-full border" />
+            <div>
+              <p class="text-sm font-semibold">Ceresense DevOps</p>
+              <p class="text-xs text-gray-400">July 4, 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border border-gray-200">
+        <img src="cloud.jpeg" class="w-full h-52 object-cover" alt="Web Dev">
+        <div class="p-5 space-y-3">
+          <span class="text-sm text-blue-600 font-semibold">Engineering</span>
+          <h3 class="text-lg font-bold leading-snug">Modular Web Apps @ Ceresense</h3>
+          <p class="text-gray-600 text-sm">
+            Our engineering team shares how we scale React applications with reusable micro frontends and component-driven design.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <img src="https://randomuser.me/api/portraits/men/18.jpg" class="w-9 h-9 rounded-full border" />
+            <div>
+              <p class="text-sm font-semibold">Ceresense Web Team</p>
+              <p class="text-xs text-gray-400">July 3, 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition border border-gray-200">
+        <img src="Ai.jpeg" class="w-full h-52 object-cover" alt="AI Analytics">
+        <div class="p-5 space-y-3">
+          <span class="text-sm text-blue-600 font-semibold">AI, Cloud</span>
+          <h3 class="text-lg font-bold leading-snug">Smart Analytics with AI & Ceresense Cloud</h3>
+          <p class="text-gray-600 text-sm">
+            Explore how we infused intelligence into dashboards using Python ML models and real-time cloud computation.
+          </p>
+          <div class="flex items-center gap-3 pt-2">
+            <img src="https://randomuser.me/api/portraits/women/35.jpg" class="w-9 h-9 rounded-full border" />
+            <div>
+              <p class="text-sm font-semibold">Ceresense AI Lab</p>
+              <p class="text-xs text-gray-400">July 1, 2025</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

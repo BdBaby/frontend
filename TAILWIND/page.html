@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Startup Tailwind Clone</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @keyframes pulseSlow {
+      0%, 100% { opacity: 0.4; transform: scale(1); }
+      50% { opacity: 0.8; transform: scale(1.05); }
+    }
+    .animate-pulse-slow {
+      animation: pulseSlow 8s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="bg-[#0F172A] text-white">
+
+  <!-- Background Gradient Circle -->
+  <div class="absolute right-0 top-0 w-[500px] h-[500px] bg-blue-600/30 rounded-full blur-[120px] animate-pulse-slow z-0"></div>
+
+  <!-- Navbar -->
+  <header class="flex justify-between items-center px-6 md:px-20 py-6 z-10 relative">
+    <div class="flex items-center space-x-2 font-bold text-xl">
+      <div class="w-6 h-6 bg-blue-500 rounded-sm rotate-45"></div>
+      <span>Startup</span>
+    </div>
+    <nav class="hidden md:flex space-x-8 font-medium">
+      <a href="#" class="hover:text-blue-400 transition">Home</a>
+      <a href="#" class="hover:text-blue-400 transition">About</a>
+      <a href="#" class="hover:text-blue-400 transition">Pricing</a>
+      <a href="#" class="hover:text-blue-400 transition">Support</a>
+      <div class="relative group">
+        <button class="hover:text-blue-400 transition">Pages ▾</button>
+        <!-- Dropdown (optional) -->
+        <div class="absolute hidden group-hover:block bg-white text-black mt-2 p-2 rounded shadow-md">
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Page 1</a>
+          <a href="#" class="block px-4 py-2 hover:bg-gray-100">Page 2</a>
+        </div>
+      </div>
+    </nav>
+    <div class="flex space-x-3">
+      <button class="text-sm hover:text-blue-400 transition">Sign In</button>
+      <button class="bg-blue-500 text-white px-4 py-2 rounded-lg text-sm hover:bg-blue-600 transition">Sign Up</button>
+    </div>
+  </header>
+
+  <!-- Hero Content -->
+  <section class="text-center px-6 md:px-20 py-24 relative z-10">
+    <h1 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight animate-fade-in">
+      Startup Focused<br />Tailwind CSS Template
+    </h1>
+    <p class="text-gray-300 max-w-xl mx-auto text-lg md:text-xl mb-10 animate-fade-in delay-150">
+      A Complete Tailwind CSS Web Template Crafted for Startup, SaaS, Business, Software and Agencies. Comes with high-quality design and everything you need!
+    </p>
+    <div class="flex justify-center gap-4 animate-fade-in delay-300">
+      <a href="#" class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-medium transition">Get Started</a>
+      <a href="#" class="bg-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-lg font-medium transition">Learn More</a>
+    </div>
+  </section>
+
+  <!-- Animations -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 1s ease-out both;
+    }
+    .delay-150 { animation-delay: 0.15s; }
+    .delay-300 { animation-delay: 0.3s; }
+  </style>
+
+</body>
+</html>
